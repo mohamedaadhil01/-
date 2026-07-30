@@ -41,7 +41,7 @@ Open `index.html` and find `<!-- Stage 2: love notes fan out -->`. Each note is 
     <p>Your text here.</p>
 </div>
 ```
-Just rewrite the text inside each `<p>`. There are 5 notes total (4 text notes + 1 polaroid note using `images/memory1.jpg`) — add, remove, or reorder them freely; `spawnNotes()` in `script.js` has a matching `fanOffsets` array that positions up to 5 notes, so if you add a 6th you'll want to add one more `{ dx, dy, rot }` entry there too.
+Just rewrite the text inside each `<p>`. There are 5 notes total (4 text notes + 1 polaroid note using `images/letter-photo.jpg`) — add, remove, or reorder them freely; `spawnNotes()` in `script.js` has a matching `fanOffsets` array that positions up to 5 notes, so if you add a 6th you'll want to add one more `{ dx, dy, rot }` entry there too.
 
 The polaroid note also has a live, ticking counter — "X years, Y months, Z days" plus a running clock — counting up from the moment you fell for her. To change the date, open `script.js` and edit this line near the top:
 ```js

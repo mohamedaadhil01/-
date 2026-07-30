@@ -10,7 +10,7 @@ let dobEl = document.getElementById("dob-text");
 /* ==================================
    "FALLING FOR YOU SINCE..." LIVE COUNTER
    ================================== */
-const loveStart = new Date(2019, 7, 20, 10, 45, 0); // 2019-08-20 10:45 AM (month is 0-indexed)
+const loveStart = new Date(2020, 4, 13, 14, 45, 0); // 2020-05-13 2:45 PM (month is 0-indexed)
 
 function pad(n) { return String(n).padStart(2, "0"); }
 
