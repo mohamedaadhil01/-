@@ -1,4 +1,4 @@
-# Ruqayah's Birthday Page — Setup Guide
+# Ilma Birthday Page — Setup Guide
 
 Everything below is written so you can do it without touching much code.
 
